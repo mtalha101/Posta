@@ -490,30 +490,6 @@ cp .env.example .env
 npm run dev
 ```
 
-### Environment Variables
-
-```env
-# Firebase (Posta)
-VITE_FIREBASE_API_KEY=your_api_key
-VITE_FIREBASE_AUTH_DOMAIN=your_auth_domain
-VITE_FIREBASE_PROJECT_ID=your_project_id
-VITE_FIREBASE_STORAGE_BUCKET=your_storage_bucket
-VITE_FIREBASE_MESSAGING_SENDER_ID=your_sender_id
-VITE_FIREBASE_APP_ID=your_app_id
-
-# Firebase (Rubu - for video data)
-VITE_RUBU_FIREBASE_API_KEY=your_rubu_api_key
-VITE_RUBU_FIREBASE_PROJECT_ID=your_rubu_project_id
-
-# Stripe
-VITE_STRIPE_FUNCTION_BASE_URL=https://your-functions.run.app
-VITE_STRIPE_TIER1_PRICE_ID_TEST=price_xxx
-VITE_STRIPE_TIER2_PRICE_ID_TEST=price_xxx
-
-# Environment
-VITE_ENV=dev
-```
-
 ### Build Commands
 
 ```bash
